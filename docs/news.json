@@ -1,5 +1,77 @@
 [
  {
+  "id": "79e63bf5fff1720f",
+  "player": "Kevin Porter",
+  "team": "ORL",
+  "headline": "Kevin Porter Jr. (reconditioning) has been ruled out against the Pistons on Sunday.",
+  "body": "KPJ’s debut for Orlando will have to wait at least one more game. His next chance to play will come in Dallas on Wednesday.",
+  "author": "Noah Rubin",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/kevin-porter-jr/10862/news",
+  "pubDate": "Sun, 29 Nov 2026 18:55:16 +0000"
+ },
+ {
+  "id": "d2b091ad9f3c7f0b",
+  "player": "Anthony Black",
+  "team": "ORL",
+  "headline": "Anthony Black (back) is questionable to play against the Pistons on Sunday.",
+  "body": "Black missed Saturday’s game against Washington, though he could be back to take on Detroit. Orlando utilized a big starting unit, with Goga Bitadze starting alongside Wendell Carter Jr. in the frontcourt. They could try that again if Black remains out.",
+  "author": "Noah Rubin",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/anthony-black/169505/news",
+  "pubDate": "Sun, 29 Nov 2026 18:55:16 +0000"
+ },
+ {
+  "id": "284c0e7b04edeef1",
+  "player": "Duncan Robinson",
+  "team": "DET",
+  "headline": "Duncan Robinson (quad) has been ruled out against the Magic on Sunday.",
+  "body": "Robinson will remain out for a seventh straight game, which was expected after he was initially listed as doubtful. Kevin Huerter will continue to start in his place.",
+  "author": "Noah Rubin",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/duncan-robinson/10767/news",
+  "pubDate": "Sun, 29 Nov 2026 18:55:16 +0000"
+ },
+ {
+  "id": "ec024ac9b83907e5",
+  "player": "Miles McBride",
+  "team": "NYK",
+  "headline": "Miles McBride (adductor) is probable to play against the Hawks on Sunday.",
+  "body": "McBride is now expected to make his return from a two-game absence. Jose Alvarado took on extra minutes with McBride unavailable, but that will change with McBride back.",
+  "author": "Noah Rubin",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/miles-mcbride/00000188-9cf1-da6b-abd8-fcfddfab0026/news",
+  "pubDate": "Sun, 29 Nov 2026 18:55:16 +0000"
+ },
+ {
+  "id": "7e62dc7167aeb2d4",
+  "player": "Jordan Clarkson",
+  "team": "NYK",
+  "headline": "Jordan Clarkson (foot) is probable to play against the Hawks on Sunday.",
+  "body": "Clarkson is expected to make a return from a four-game absence. Pacome Dadiet has taken on a role off the bench during that stretch, but he’ll likely be pumped back out of the rotation with Clarkson returning.",
+  "author": "Noah Rubin",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/jordan-clarkson/00000188-9cf0-da6b-abd8-fcfdc91d003f/news",
+  "pubDate": "Sun, 29 Nov 2026 18:55:16 +0000"
+ },
+ {
+  "id": "fe1b40a8da0a16ca",
+  "player": "Bennedict Mathurin",
+  "team": "NOP",
+  "headline": "Bennedict Mathurin (foot) has been downgraded to out for Sunday’s game against the Trail Blazers.",
+  "body": "Mathurin will miss a ninth straight game, though the initial questionable tag could indicate a return is close. However, Mathurin hasn’t been a big part of the Pelicans’ rotation in his recent appearances, so his status won’t have much of an impact on fantasy basketball.",
+  "author": "Noah Rubin",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/bennedict-mathurin/11276/news",
+  "pubDate": "Sun, 29 Nov 2026 18:55:16 +0000"
+ },
+ {
   "id": "6b20e2a5d7ad8ba9",
   "player": "Kentavious Caldwell-Pope",
   "team": "PHI",
@@ -1726,77 +1798,5 @@
   "source": "",
   "link": "https://www.nbcsports.com/nba/josh-hart/10642/news",
   "pubDate": "Wed, 25 Nov 2026 19:59:53 +0000"
- },
- {
-  "id": "71078337edf5ce90",
-  "player": "Karl-Anthony Towns",
-  "team": "NYK",
-  "headline": "Karl-Anthony Towns (knee) is probable for Wednesday’s game against the Cavaliers.",
-  "body": "Towns was upgraded to probable Wednesday afternoon. It’s good news for the 31-year-old center, who is dealing with right knee inflammation. Towns could see a boost in usage if Jalen Brunson (illness) is ruled out.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/karl-anthony-towns/10334/news",
-  "pubDate": "Wed, 25 Nov 2026 19:59:53 +0000"
- },
- {
-  "id": "7e3928349d562bb5",
-  "player": "Jalen Brunson",
-  "team": "NYK",
-  "headline": "Jalen Brunson (illness) is questionable for Wednesday’s game against the Cavaliers.",
-  "body": "Brunson popped up on the injury report Wednesday afternoon as questionable with an illness. He’s potentially on the wrong side of questionable here. Jose Alvarado would start and be worth streaming if Brunson is ruled out.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/jalen-brunson/10755/news",
-  "pubDate": "Wed, 25 Nov 2026 19:59:53 +0000"
- },
- {
-  "id": "9403629b106d0833",
-  "player": "Markelle Fultz",
-  "team": "TOR",
-  "headline": "Michael Scotto of Hoops Hype reports that Markelle Fultz is joining the Raptors’ G League affiliate.",
-  "body": "Fultz spent time with the Raptors’ G League affiliate Raptors 905 last season and even made five appearances with their parent club. The former No. 1 pick in the 2017 NBA Draft, Fultz has spent time with four different teams in his nine-year career.",
-  "author": "Nick Shlain",
-  "category": "Transaction",
-  "source": "Michael Scotto",
-  "link": "https://www.nbcsports.com/nba/markelle-fultz/10585/news",
-  "pubDate": "Wed, 25 Nov 2026 19:59:53 +0000"
- },
- {
-  "id": "b91c69645875aead",
-  "player": "Grayson Allen",
-  "team": "CHA",
-  "headline": "Grayson Allen (concussion) is out for Wednesday’s game against the Bulls.",
-  "body": "Allen is set to miss his fourth game in a row with a concussion. Sion James will continue starting in his absence, but doesn’t provide enough fantasy value to be worth streaming in most leagues.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/grayson-allen/10789/news",
-  "pubDate": "Wed, 25 Nov 2026 19:59:53 +0000"
- },
- {
-  "id": "007dc0101c9b02cc",
-  "player": "Christian Braun",
-  "team": "DEN",
-  "headline": "Christian Braun notched 15 points (5-of-8 FGs, 2-of-2 FTs), two rebounds, four assists, one steal, one block and three three-pointers in Tuesday’s loss to the Mavericks.",
-  "body": "Braun recorded a full stat line on Tuesday, and he continues to provide top-100 fantasy value. He’s reached double figures in scoring in seven straight games and has been a top-50 player over the last two weeks. After a subpar 2025-26 season in which he played a career-low 44 games, Braun has rebounded nicely. And given the lack of production from Denver’s bench, there are likely to be even more opportunities for Braun to make some things happen as a scorer.",
-  "author": "Raphielle Johnson",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/christian-braun/11309/news",
-  "pubDate": "Wed, 25 Nov 2026 10:23:59 +0000"
- },
- {
-  "id": "90167cbc28057247",
-  "player": "Cameron Johnson",
-  "team": "DEN",
-  "headline": "Cameron Johnson accounted for 17 points (5-of-15 FGs, 3-of-4 FTs), five rebounds, three assists and four three-pointers in Tuesday’s loss to the Mavericks.",
-  "body": "Matching his season-high with four three-pointers, Johnson is 8-of-16 from beyond the arc over his last two games. His overall field-goal percentage against the Mavericks wasn’t good, but fantasy managers should be encouraged that Johnson kept shooting instead of passing up looks. Unfortunately, Johnson didn’t record any defensive stats, but he is averaging 1.2 steals per game.",
-  "author": "Raphielle Johnson",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/cameron-johnson/00000188-9cf1-da6b-abd8-fcfd6bf901bc/news",
-  "pubDate": "Wed, 25 Nov 2026 10:23:59 +0000"
  }
 ]
