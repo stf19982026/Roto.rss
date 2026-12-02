@@ -1,5 +1,29 @@
 [
  {
+  "id": "730ab35991dfd7dd",
+  "player": "Jaylen Brown",
+  "team": "PHI",
+  "headline": "Jaylen Brown (hamstring) is out for Wednesday’s matchup with the Nuggets.",
+  "body": "Brown’s streak of absences will extend to four, and it’s unclear when he’ll be available to return. With so many of Philadelphia’s key starters and reserves sidelined or doubtful against Denver, Kentavious Caldwell-Pope is a likely choice to replace Brown in the starting lineup.",
+  "author": "Zak Hanshew",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/jaylen-brown/10472/news",
+  "pubDate": "Wed, 02 Dec 2026 18:20:42 +0000"
+ },
+ {
+  "id": "756b4a094b41c456",
+  "player": "LaMelo Ball",
+  "team": "MIN",
+  "headline": "Timberwolves reporter Charlie Walton reports that LaMelo Ball (ankle) is out for Wednesday’s matchup with the Clippers.",
+  "body": "Ball will be sidelined for a fourth straight game, but according to Walton, he’s considered day-to-day and may be nearing a return. Over the last three games with Ball on the sideline, Bones Hyland has averaged 15.7 points, 4.3 rebounds and 5.3 assists, and Terrence Shannon Jr. has averaged 14.3 points, 3.7 rebounds and 3.3 assists. Both are worth streaming until Ball returns.",
+  "author": "Zak Hanshew",
+  "category": "Injury",
+  "source": "Charlie Walton",
+  "link": "https://www.nbcsports.com/nba/lamelo-ball/10996/news",
+  "pubDate": "Wed, 02 Dec 2026 18:20:42 +0000"
+ },
+ {
   "id": "beea48b612588290",
   "player": "Scoot Henderson",
   "team": "POR",
@@ -1774,29 +1798,5 @@
   "source": "",
   "link": "https://www.nbcsports.com/nba/jordan-poole/10882/news",
   "pubDate": "Sat, 28 Nov 2026 11:19:53 +0000"
- },
- {
-  "id": "e787d8350fd1945f",
-  "player": "Immanuel Quickley",
-  "team": "TOR",
-  "headline": "Immanuel Quickley recorded a triple-double on Friday with 24 points (8-of-15 FGs), 10 rebounds, 14 assists, one steal and four three-pointers in a 124-100 win over the Nets.",
-  "body": "For the third time in his career and the first time since his second season, Quickley recorded a triple-double. He also set a season high for assists in what was his best performance of the season. Quickley has had a solid season, but this type of production isn’t something managers should expect to come often. Quickly has seen his usage increase with all the injuries they’re facing, which is a trend that should continue with Kawhi Leonard (knee) and RJ Barrett (hamstring) still sidelined.",
-  "author": "Noah Rubin",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/immanuel-quickley/11022/news",
-  "pubDate": "Sat, 28 Nov 2026 04:19:47 +0000"
- },
- {
-  "id": "5a0048a25135c92a",
-  "player": "Scottie Barnes",
-  "team": "TOR",
-  "headline": "Scottie Barnes led the Raptors with 34 points (11-of-20 FGs, 10-of-10 FTs), one rebound, five assists, three blocks and two three-pointers against the Nets on Friday.",
-  "body": "Barnes got off to a hot start in this game, scoring 22 points in the first half alone. He didn’t stay quite as hot after the break, but he was still able to turn in another strong scoring night. He has scored at least 30 points in three of his last five games while averaging 28.8 points, 4.8 rebounds, 4.8 assists, 2.2 blocks and 1.8 triples per game during this stretch. He’ll look to keep it going against the Nuggets on Sunday to close out the week.",
-  "author": "Noah Rubin",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/scottie-barnes/11111/news",
-  "pubDate": "Sat, 28 Nov 2026 04:19:47 +0000"
  }
 ]
