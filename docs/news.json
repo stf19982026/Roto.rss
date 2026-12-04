@@ -1,5 +1,41 @@
 [
  {
+  "id": "da63b78198c39855",
+  "player": "Cade Cunningham",
+  "team": "DET",
+  "headline": "Cade Cunningham (knee) is out for Saturday’s game against the Celtics.",
+  "body": "Cunningham is set to miss his fifth game in a row due to a knee injury. Daniss Jenkins and Isaiah Joe have been particularly valuable in fantasy in Cunningham’s absence and that should continue Saturday against the Celtics. Cunningham’s next opportunity to suit up will come Sunday against the Pacers on the road.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/cade-cunningham/11119/news",
+  "pubDate": "Fri, 04 Dec 2026 23:56:13 +0000"
+ },
+ {
+  "id": "23c3465d17912a17",
+  "player": "Tobias Harris",
+  "team": "SAS",
+  "headline": "Tobias Harris (calf) participated in a G League practice on Thursday and in the Spurs’ shootaround ahead of Friday’s game against the Mavericks.",
+  "body": "Harris, who has yet to make his Spurs debut due to a calf strain, may be close to doing so. After practicing with the Spurs’ G League affiliate on Thursday, he traveled to Dallas with the team and participated in Friday’s pregame shootaround. Given the time missed and the Spurs’ general approach to player returns from injury, Harris’ minutes are likely to be managed once he’s cleared to play.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "San Antonio Express-News",
+  "link": "https://www.nbcsports.com/nba/tobias-harris/9545/news",
+  "pubDate": "Fri, 04 Dec 2026 23:56:13 +0000"
+ },
+ {
+  "id": "e021738d723e332f",
+  "player": "Quenton Jackson",
+  "team": "IND",
+  "headline": "Quenton Jackson (foot) has been diagnosed with a Jones fracture and will be sidelined for 10-12 weeks.",
+  "body": "Jackson injured his foot during Wednesday’s win over the Hawks and was initially considered questionable to return. However, he did not return and has now been diagnosed with a Jones fracture. How much Jackson’s absence affects the Pacers’ rotation depends on the health of Tyrese Haliburton and T.J. McConnell, who have both missed time with hamstring injuries. Braden Smith is still on a two-way contract, so his opportunities will likely be limited as long as Haliburton and McConnell are healthy.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "Dustin Dopirak",
+  "link": "https://www.nbcsports.com/nba/quenton-jackson/11291/news",
+  "pubDate": "Fri, 04 Dec 2026 23:56:13 +0000"
+ },
+ {
   "id": "cab912862ac9c7bc",
   "player": "Marcus Sasser",
   "team": "DAL",
@@ -1761,42 +1797,6 @@
   "category": "Injury",
   "source": "",
   "link": "https://www.nbcsports.com/nba/kasparas-jakucionis/248883/news",
-  "pubDate": "Sat, 28 Nov 2026 21:13:27 +0000"
- },
- {
-  "id": "17a038b6ba7d0d1d",
-  "player": "Kyle Kuzma",
-  "team": "MIL",
-  "headline": "Kyle Kuzma (foot) is out for Saturday’s game against the Thunder.",
-  "body": "Kuzma is dealing with left foot inflammation and will miss Saturday’s game against the Thunder. With the Bucks missing multiple starters Saturday, it’s unclear how the starting lineup will shake out.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/kyle-kuzma/00000188-9cf0-da6b-abd8-fcfdc91e0003/news",
-  "pubDate": "Sat, 28 Nov 2026 21:13:27 +0000"
- },
- {
-  "id": "66b595dc9bd1742d",
-  "player": "Jaime Jaquez",
-  "team": "MIL",
-  "headline": "Jaime Jaquez Jr. (ankle) is out for Saturday’s game against the Thunder.",
-  "body": "Jaquez is dealing with a right ankle impingement and will miss Saturday’s game against the Thunder. Nate Ament could move into the starting lineup in his absence, but isn’t worth streaming in most fantasy leagues.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/jaime-jaquez-jr/169532/news",
-  "pubDate": "Sat, 28 Nov 2026 21:13:27 +0000"
- },
- {
-  "id": "16f16c579e94a828",
-  "player": "Tyler Herro",
-  "team": "MIL",
-  "headline": "Tyler Herro (foot) is out for Saturday’s game against the Thunder.",
-  "body": "Herro is dealing with right foot soreness and will miss Saturday’s game against the Thunder. Brayden Burries figures to move into the starting lineup and could be worth streaming with two 20-point games in his last four games.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/tyler-herro/10868/news",
   "pubDate": "Sat, 28 Nov 2026 21:13:27 +0000"
  }
 ]
