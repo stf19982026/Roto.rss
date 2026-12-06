@@ -1,5 +1,77 @@
 [
  {
+  "id": "0107ce767801187a",
+  "player": "Giannis Antetokounmpo",
+  "team": "MIA",
+  "headline": "Giannis Antetokounmpo (toe) is questionable for Monday’s game against the Pacers.",
+  "body": "Antetokounmpo is dealing with left toe soreness and is questionable for Monday’s matchup with the Pacers. Bobby Portis would move into the starting lineup if Antetokounmpo is ultimately ruled out.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/giannis-antetokounmpo/10071/news",
+  "pubDate": "Sun, 06 Dec 2026 20:58:17 +0000"
+ },
+ {
+  "id": "992e12d099212fac",
+  "player": "Tari Eason",
+  "team": "HOU",
+  "headline": "Tari Eason (illness) is available for Sunday’s game against the Suns.",
+  "body": "Eason was initially listed as questionable with an illness, but he’s been cleared for action Sunday against the Suns. He’ll have his usual bench role in the matchup with Phoenix.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/tari-eason/11278/news",
+  "pubDate": "Sun, 06 Dec 2026 20:58:17 +0000"
+ },
+ {
+  "id": "4f53c5d4c7510683",
+  "player": "Dejounte Murray",
+  "team": "PHX",
+  "headline": "Dejounte Murray (conditioning) is out for Sunday’s game against the Rockets.",
+  "body": "Murray is out Sunday due to conditioning reasons. Collin Gillespie should start for the Suns and see a boost in fantasy value. Murray’s next chance to suit up will come Thursday against the Thunder.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/dejounte-murray/10470/news",
+  "pubDate": "Sun, 06 Dec 2026 20:58:17 +0000"
+ },
+ {
+  "id": "ad53386e42a727f7",
+  "player": "Meleek Thomas",
+  "team": "CLE",
+  "headline": "Meleek Thomas (illness) is questionable for Sunday’s game against the Magic.",
+  "body": "Thomas was added to the injury report as questionable for Sunday’s matchup with the Magic due to an illness. If the 20-year-old guard is ruled out, Sam Merrill could see extra minutes off the bench.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/meleek-thomas/0000019e-fdf4-df54-a1bf-fdf495100000/news",
+  "pubDate": "Sun, 06 Dec 2026 20:58:17 +0000"
+ },
+ {
+  "id": "2ccd13bc8452934a",
+  "player": "Jaden McDaniels",
+  "team": "MIN",
+  "headline": "Jaden McDaniels (illness) is questionable for Sunday’s game against the Clippers.",
+  "body": "McDaniels was added to the injury report Sunday afternoon as questionable with an illness. The 26-year-old forward will have a few hours to recover before the matchup with the Clippers. If McDaniels is ruled out, Ayo Dosunmu and Bones Hyland figure to be the biggest beneficiaries.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/jaden-mcdaniels/11006/news",
+  "pubDate": "Sun, 06 Dec 2026 20:58:17 +0000"
+ },
+ {
+  "id": "e5910a847ac31d9a",
+  "player": "Deandre Ayton",
+  "team": "WAS",
+  "headline": "Deandre Ayton (illness) is out for Sunday’s game against the Knicks.",
+  "body": "Ayton was initially listed as questionable, but has since been ruled out for Sunday’s matchup with the Knicks due to an illness. While the 28-year-old center’s absence cuts into the Wizards’ big man depth, it won’t impact fantasy basketball.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/deandre-ayton/10728/news",
+  "pubDate": "Sun, 06 Dec 2026 20:58:17 +0000"
+ },
+ {
   "id": "1df21229776f1721",
   "player": "Donovan Clingan",
   "team": "POR",
@@ -1726,77 +1798,5 @@
   "source": "Sahal Arwo",
   "link": "https://www.nbcsports.com/nba/deni-avdija/10994/news",
   "pubDate": "Mon, 30 Nov 2026 03:44:35 +0000"
- },
- {
-  "id": "aa633a2246df0c55",
-  "player": "Scottie Barnes",
-  "team": "TOR",
-  "headline": "Scottie Barnes erupted for 41 points (16-of-29 FGs, 7-of-8 FTs), 10 rebounds, four assists and one block over 38 minutes to propel the Raptors to a 118-105 win over the Nuggets.",
-  "body": "Barnes consistently found openings in Denver’s defense, making the Nuggets pay with an efficient midrange attack, recording his third double-double of the season. The 25-year-old scoring machine has been sizzling-hot of late, scoring at least 29 points in five of his last six contests. He’s delivered top 20 overall value this season, averaging 26.6 points, 6.8 rebounds, 4.9 assists, 1.6 steals and 1.2 blocks through 14 games. The Raptors have a two-game week on tap that features a back-to-back against the Rockets and Spurs.",
-  "author": "George Bissell",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/scottie-barnes/11111/news",
-  "pubDate": "Mon, 30 Nov 2026 03:44:35 +0000"
- },
- {
-  "id": "a96847823f21498d",
-  "player": "Nikola Jokić",
-  "team": "DEN",
-  "headline": "Nikola Jokić accumulated 24 points (9-of-14 FGs, 5-of-5 FTs), eight rebounds, four assists and two steals over 38 minutes in Sunday’s loss to the Raptors.",
-  "body": "Jokić shook off a slow start offensively by his lofty standards for 13 second-half points, surpassing the 20-point threshold for the 12th time in 18 games this season. He fell two rebounds shy of his 14th double-double effort of the year. The 31-year-old franchise cornerstone has shown zero signs of slowing down in his early-30’s and has delivered first-round fantasy value this season, averaging 24.2 points, 10.7 rebounds, 9.0 assists, 1.6 steals and 0.8 blocks. That’ll do. The Nuggets have a quick turnaround on Monday with the tail-end of a back-to-back against the Pistons before closing out a three-game week with matchups against the 76ers and Kings.",
-  "author": "George Bissell",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/nikola-jokic/10336/news",
-  "pubDate": "Mon, 30 Nov 2026 03:44:35 +0000"
- },
- {
-  "id": "fa0c4d0075f1e378",
-  "player": "Immanuel Quickley",
-  "team": "TOR",
-  "headline": "Immanuel Quickley recorded 18 points (7-of-13 FGs, 1-of-1 FTs), one rebound and 14 assists over 33 minutes in Sunday’s win over the Nuggets.",
-  "body": "Quickley continued to feed a red-hot Scottie Barnes, helping him reach double-digit assists for the second straight game and the third time in his last four contests. The 27-year-old speedster is enjoying a career-best season offensively, averaging 17.9 points, 3.7 rebounds and 6.9 assists through 17 games. The Raptors have just two games on the schedule next week, with a back-to-back against the Rockets and Spurs.",
-  "author": "George Bissell",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/immanuel-quickley/11022/news",
-  "pubDate": "Mon, 30 Nov 2026 03:44:35 +0000"
- },
- {
-  "id": "b62801f954df37a5",
-  "player": "Jamal Murray",
-  "team": "DEN",
-  "headline": "Jamal Murray chipped in 18 points (7-of-19 FGs, 4-of-4 FTs), three rebounds, four assists and two steals over 34 minutes in Sunday’s loss to the Raptors.",
-  "body": "Murray has been outstanding over the last few weeks, including 36 and 45-point eruptions over the last week, but he wasn’t able to get going from three-point range in this one, going 0-for-5 from beyond the arc. He still managed to turn in a respectable performance, but Denver shot just 23 percent (7-of-30) from behind the line, which led to their undoing in a tough road matchup north of the border. The Nuggets have a quick turnaround on Monday with the tail-end of a back-to-back against the Pistons before closing out a three-game week with matchups against the 76ers and Kings.",
-  "author": "George Bissell",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/jamal-murray/10462/news",
-  "pubDate": "Mon, 30 Nov 2026 03:44:35 +0000"
- },
- {
-  "id": "63187cd47bf4fb4b",
-  "player": "Deni Avdija",
-  "team": "POR",
-  "headline": "Deni Avdija (quad) will not return to Sunday’s game against the Pelicans.",
-  "body": "Avdija suffered a right quad contusion during the second quarter of Sunday’s game. Although he wanted to stay in the game, the Blazers’ training staff overruled the star forward and took him to the locker room. Jrue Holiday started the third quarter for Avdija, and there should also be additional minutes available to Scoot Henderson if Deni misses time.",
-  "author": "Raphielle Johnson",
-  "category": "Injury",
-  "source": "Portland Trail Blazers",
-  "link": "https://www.nbcsports.com/nba/deni-avdija/10994/news",
-  "pubDate": "Mon, 30 Nov 2026 01:12:53 +0000"
- },
- {
-  "id": "1b606c07aa6b873e",
-  "player": "Rudy Gobert",
-  "team": "MIN",
-  "headline": "Rudy Gobert (foot) is available for Sunday’s game against the Kings.",
-  "body": "Gobert is available after being listed as questionable on the initial injury report. As a result, Joan Beringer will continue to come off the bench.",
-  "author": "Raphielle Johnson",
-  "category": "Injury",
-  "source": "Minnesota Timberwolves",
-  "link": "https://www.nbcsports.com/nba/rudy-gobert/10070/news",
-  "pubDate": "Mon, 30 Nov 2026 01:12:53 +0000"
  }
 ]
