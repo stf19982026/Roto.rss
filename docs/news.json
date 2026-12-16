@@ -1,5 +1,29 @@
 [
  {
+  "id": "587e2889bb67b9fc",
+  "player": "Dean Wade",
+  "team": "PHI",
+  "headline": "Dean Wade (hamstring) is questionable for Thursday’s game against the Mavericks.",
+  "body": "Wade has missed Philadelphia’s last seven games with a hamstring injury. His return would bolster the 76ers’ frontcourt depth, but he isn’t a player who must be rostered in most redraft leagues.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "Christopher Hine",
+  "link": "https://www.nbcsports.com/nba/dean-wade/10932/news",
+  "pubDate": "Wed, 16 Dec 2026 22:21:37 +0000"
+ },
+ {
+  "id": "813136175c3ca95c",
+  "player": "Jaylen Brown",
+  "team": "PHI",
+  "headline": "Jaylen Brown (hamstring) is questionable for Thursday’s game against the Mavericks.",
+  "body": "Reports at the start of the week indicated that Brown was targeting Thursday to return from a hamstring injury that has sidelined him for Philadelphia’s last eight games. If he can play, Dominick Barlow would likely come off the bench.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "Christopher Hine",
+  "link": "https://www.nbcsports.com/nba/jaylen-brown/10472/news",
+  "pubDate": "Wed, 16 Dec 2026 22:21:37 +0000"
+ },
+ {
   "id": "0c7a9c91381e0752",
   "player": "Labaron Philon",
   "team": "PHI",
@@ -1773,30 +1797,6 @@
   "category": "",
   "source": "NBA Lineups",
   "link": "https://www.nbcsports.com/nba/herbert-jones/00000188-9cf1-da6b-abd8-fcfddfab0012/news",
-  "pubDate": "Tue, 08 Dec 2026 01:50:22 +0000"
- },
- {
-  "id": "8b576c54b7d5e753",
-  "player": "Gui Santos",
-  "team": "GSW",
-  "headline": "Stephen Curry, Brandin Podziemski, Yaxel Lendeborg, Gui Santos and Draymond Green will start Monday’s game against the Pelicans.",
-  "body": "Monday’s game brings about two changes to the Warriors’ starting lineup. The most important is Curry, who’s back after missing time with an oblique abdominal tear. His return means that De’Anthony Melton will come off the bench. The other change is Santos, who steps in for Charles Bassey.",
-  "author": "Raphielle Johnson",
-  "category": "",
-  "source": "Anthony Slater",
-  "link": "https://www.nbcsports.com/nba/gui-santos/00000188-9cf2-da6b-abd8-fcff1973006e/news",
-  "pubDate": "Tue, 08 Dec 2026 01:50:22 +0000"
- },
- {
-  "id": "ef86bdff092fdb44",
-  "player": "Scottie Barnes",
-  "team": "TOR",
-  "headline": "Immanuel Quickley, Ja’Kobe Walter, Scottie Barnes, Allen Graves and Jakob Poeltl will start Monday’s game against the Hornets.",
-  "body": "Barnes and Quickley are back after missing Wednesday’s loss to the Spurs. As a result, Jamal Shead and Jamison Battle will come off the bench. The other three starters are unchanged.",
-  "author": "Raphielle Johnson",
-  "category": "",
-  "source": "NBA Lineups",
-  "link": "https://www.nbcsports.com/nba/scottie-barnes/11111/news",
   "pubDate": "Tue, 08 Dec 2026 01:50:22 +0000"
  }
 ]
