@@ -1,5 +1,29 @@
 [
  {
+  "id": "f31246848cc7bbda",
+  "player": "Brandon Miller",
+  "team": "CHA",
+  "headline": "Brandon Miller (concussion) is probable for Saturday’s game against the Trail Blazers.",
+  "body": "This is good news. Miller took an inadvertent elbow from OKC’s Aday Mara in the first quarter of Friday’s game against the Thunder and didn’t return due to concussion-like symptoms. He’s now likely to suit up Saturday given his probable status, which means those symptoms have subsided.",
+  "author": "Nick Shlain",
+  "category": "",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/brandon-miller/169507/news",
+  "pubDate": "Sat, 19 Dec 2026 18:55:20 +0000"
+ },
+ {
+  "id": "2cb67b8bf062c06e",
+  "player": "Wendell Carter",
+  "team": "ORL",
+  "headline": "Wendell Carter Jr. (ankle) is questionable for Saturday’s game against the Hawks.",
+  "body": "Carter missed Friday’s game with a sprained ankle, which allowed Nikola Vučević to make his first start of the season. Vučević finished with just six points on 12 attempts. He’s not worth picking up if Carter is ruled out again Saturday.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/wendell-carter-jr/10731/news",
+  "pubDate": "Sat, 19 Dec 2026 18:55:20 +0000"
+ },
+ {
   "id": "eba0676bbf75ed75",
   "player": "Tobias Harris",
   "team": "SAS",
@@ -1773,30 +1797,6 @@
   "category": "Recap",
   "source": "",
   "link": "https://www.nbcsports.com/nba/sam-merrill/11050/news",
-  "pubDate": "Wed, 16 Dec 2026 14:24:53 +0000"
- },
- {
-  "id": "7945bc54f0c3223d",
-  "player": "Evan Mobley",
-  "team": "CLE",
-  "headline": "Evan Mobley finished Tuesday’s loss to the Spurs with 12 points (3-of-4 FGs, 4-of-6 FTs), eight rebounds, four assists, one block and two three-pointers.",
-  "body": "To the dismay of many fantasy managers, Mobley had just four official shot attempts in Tuesday’s game, a season low. That’s quite the departure for him, as he shot 11-of-16 from the field in Saturday’s loss to the Warriors. For Cleveland to have any chance of being as good as it hopes to be, they need a consistently assertive Mobley, even with James Harden and Donovan Mitchell on the floor. And fantasy managers would like to see him play at that level as well. Wednesday’s game against the Magic is Cleveland’s first back-to-back since Mobley returned from his toe injury, so he could be included on the initial injury report.",
-  "author": "Raphielle Johnson",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/evan-mobley/11121/news",
-  "pubDate": "Wed, 16 Dec 2026 14:24:53 +0000"
- },
- {
-  "id": "6e0471039ff94af8",
-  "player": "Jarrett Allen",
-  "team": "CLE",
-  "headline": "Jarrett Allen accounted for 15 points (7-of-10 FGs, 1-of-3 FTs), 12 rebounds, two assists and one block in Tuesday’s loss to the Spurs.",
-  "body": "Allen recorded double-digit rebounds for the eighth time this season on Tuesday, recording his sixth double-double. This season, Allen is providing top-100 fantasy value, but he doesn’t offer a particularly high fantasy ceiling. Given the current Cavaliers roster, that’s unlikely to change anytime soon. Cleveland plays three more games this week, starting with the Magic on Wednesday. Allen missed the second game of Cleveland’s most recent back-to-back in mid-November, so his name could show up on the injury report.",
-  "author": "Raphielle Johnson",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/jarrett-allen/10581/news",
   "pubDate": "Wed, 16 Dec 2026 14:24:53 +0000"
  }
 ]
