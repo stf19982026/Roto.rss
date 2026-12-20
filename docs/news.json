@@ -1,5 +1,17 @@
 [
  {
+  "id": "96b49a84cc096eda",
+  "player": "Cameron Boozer",
+  "team": "MEM",
+  "headline": "Cameron Boozer (ankle) is out for Sunday’s game against the Suns.",
+  "body": "Listed as doubtful on the Grizzlies’ initial injury report, Boozer will remain out for at least one more game. Kris Murray has replaced him in the starting lineup and should continue to fill that role until the rookie returns.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/cameron-boozer/0000019e-f8cd-df54-a1bf-fcfdfe290000/news",
+  "pubDate": "Sun, 20 Dec 2026 16:14:05 +0000"
+ },
+ {
   "id": "232f4cdc7c9f8693",
   "player": "Rui Hachimura",
   "team": "DEN",
@@ -1785,18 +1797,6 @@
   "category": "Injury",
   "source": "NBA Injury Report",
   "link": "https://www.nbcsports.com/nba/alex-caruso/10652/news",
-  "pubDate": "Thu, 17 Dec 2026 23:09:12 +0000"
- },
- {
-  "id": "ab1b5d7a460bcf6b",
-  "player": "Isaiah Hartenstein",
-  "team": "OKC",
-  "headline": "Isaiah Hartenstein (back) is not on the injury report against the Hornets on Friday.",
-  "body": "Hartenstein will be back following a two-game absence. Alex Caruso (ankle) is out, so Hartenstein should fill his starting spot, with Aday Mara remaining a starter.",
-  "author": "Noah Rubin",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/isaiah-hartenstein/10735/news",
   "pubDate": "Thu, 17 Dec 2026 23:09:12 +0000"
  }
 ]
