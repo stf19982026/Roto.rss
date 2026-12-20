@@ -1,5 +1,53 @@
 [
  {
+  "id": "f174af90440f7157",
+  "player": "Ryan Dunn",
+  "team": "PHX",
+  "headline": "Dejounte Murray, Devin Booker, Ryan Dunn, Miles Bridges and Khaman Maluach will start Sunday’s game against the Grizzlies.",
+  "body": "The Suns won’t have Dillon Brooks for Sunday’s game, as he injured his knee during Friday’s win over the Bucks. He’ll be replaced in the lineup by Dunn, who offers limited fantasy value whether he starts or comes off the bench.",
+  "author": "Raphielle Johnson",
+  "category": "",
+  "source": "NBA Lineups",
+  "link": "https://www.nbcsports.com/nba/ryan-dunn/205655/news",
+  "pubDate": "Sun, 20 Dec 2026 21:37:50 +0000"
+ },
+ {
+  "id": "d49aebe4fba85167",
+  "player": "Olivier-Maxence Prosper",
+  "team": "MEM",
+  "headline": "Olivier-Maxence Prosper (head) is available for Sunday’s game against the Suns.",
+  "body": "Added to the injury report earlier Sunday afternoon, Prosper is good to go. However, he hasn’t played the minutes needed to be a factor in fantasy basketball.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/olivier-maxence-prosper/169524/news",
+  "pubDate": "Sun, 20 Dec 2026 21:37:50 +0000"
+ },
+ {
+  "id": "1d2f6b14406f1b2a",
+  "player": "Brandon Ingram",
+  "team": "LAC",
+  "headline": "Brandon Ingram (head) and Isaiah Jackson (head) have been upgraded to probable for Sunday’s game against the Pacers.",
+  "body": "Ingram and Jackson exited Friday’s loss to the Heat with head injuries, but neither player had to enter the league’s concussion protocol. Ingram has been a fixture in the Clippers’ starting lineup when healthy, while Jackson could head to the bench for this particular matchup.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "Justin Russo",
+  "link": "https://www.nbcsports.com/nba/brandon-ingram/10467/news",
+  "pubDate": "Sun, 20 Dec 2026 21:37:50 +0000"
+ },
+ {
+  "id": "a1298ba7587a3e0b",
+  "player": "Yanic Konan Niederhäuser",
+  "team": "LAC",
+  "headline": "Yanic Konan Niederhäuser (toe) is out for Sunday’s game against the Pacers.",
+  "body": "After playing 20 minutes in Friday’s loss to the Heat, Niederhäuser will miss Sunday’s game. It’s also the first game of a back-to-back, so it’s unsurprising that the second-year center would sit. Baba Miller should pick up a few more minutes off the bench, but he isn’t worth rostering in redraft leagues.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "Justin Russo",
+  "link": "https://www.nbcsports.com/nba/yanic-konan-niederhauser/206483/news",
+  "pubDate": "Sun, 20 Dec 2026 21:37:50 +0000"
+ },
+ {
   "id": "7a8f3c831508638b",
   "player": "Luke Kennard",
   "team": "PHX",
@@ -1749,54 +1797,6 @@
   "category": "Injury",
   "source": "NBA Injury Report",
   "link": "https://www.nbcsports.com/nba/tyler-herro/10868/news",
-  "pubDate": "Fri, 18 Dec 2026 02:10:57 +0000"
- },
- {
-  "id": "60e5c20d96b9d349",
-  "player": "Karim Lopez",
-  "team": "MEM",
-  "headline": "Karim Lopez (hamstring) has been ruled out against the Rockets on Friday.",
-  "body": "Lopez has played sparingly this season, so his continued absence won’t alter the Grizzlies’ rotation.",
-  "author": "Noah Rubin",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/karim-lopez/0000019e-f8cd-df54-a1bf-fcfdfc110000/news",
-  "pubDate": "Fri, 18 Dec 2026 02:10:57 +0000"
- },
- {
-  "id": "4845b2268952cce6",
-  "player": "Bronny James",
-  "team": "LAL",
-  "headline": "Bronny James (illness) has been ruled out against the Timberwolves on Friday.",
-  "body": "This will be a third straight absence for James, though it won’t alter the Lakers’ rotation.",
-  "author": "Noah Rubin",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/bronny-james/207874/news",
-  "pubDate": "Fri, 18 Dec 2026 02:10:57 +0000"
- },
- {
-  "id": "3bb97b99c1b483b8",
-  "player": "Koa Peat",
-  "team": "PHX",
-  "headline": "Koa Peat (ankle) has been ruled out against the Bucks on Friday.",
-  "body": "Peat will miss a third straight game, though he doesn’t see the floor often when he’s healthy. This won’t impact the Suns’ rotation.",
-  "author": "Noah Rubin",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/koa-peat/0000019e-f8cd-df54-a1bf-fcfde0760000/news",
-  "pubDate": "Fri, 18 Dec 2026 02:10:57 +0000"
- },
- {
-  "id": "d61b8f64849a3c93",
-  "player": "Cameron Carr",
-  "team": "LAL",
-  "headline": "Cameron Carr (illness) is not on the injury report against the Timberwolves on Friday.",
-  "body": "Carr will be back following a one-game absence. However, he doesn’t see the floor often, so his return won’t alter the Lakers’ rotation.",
-  "author": "Noah Rubin",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/cameron-carr/0000019e-f8cd-df54-a1bf-fcfde7ad0000/news",
   "pubDate": "Fri, 18 Dec 2026 02:10:57 +0000"
  }
 ]
