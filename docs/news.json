@@ -1,5 +1,29 @@
 [
  {
+  "id": "ed6baeb10e2426b6",
+  "player": "Anthony Edwards",
+  "team": "MIN",
+  "headline": "ESPN’s Shams Charania reports that Anthony Edwards (knee) has resumed on-court workouts and is targeting a return in mid-to-late January.",
+  "body": "Edwards underwent a procedure on his right knee in October, and he’s nearing a return. Charania also notes Minnesota’s 21-10 record and the team’s luxury of being patient with its superstar. Until Edwards returns, more minutes and usage should be available for Ayo Dosunmu, Bones Hyland, Terrence Shannon Jr. and the soon-to-return Donte DiVincenzo.",
+  "author": "Zak Hanshew",
+  "category": "Injury",
+  "source": "Shams Charania",
+  "link": "https://www.nbcsports.com/nba/anthony-edwards/11008/news",
+  "pubDate": "Thu, 24 Dec 2026 20:38:28 +0000"
+ },
+ {
+  "id": "b2545e071ed062df",
+  "player": "DeMar DeRozan",
+  "team": "DEN",
+  "headline": "NBA Insider Chris B. Haynes reports that DeMar DeRozan removed himself from Wednesday’s win over the Lakers after playing only six minutes in the first half.",
+  "body": "Haynes notes that DeRozan’s future in Denver is “in question.” DeRozan is averaging just 20.7 minutes per game this season, the fewest of his career, and the first time since his 2009-10 rookie campaign that he’s seen the floor less than 30 minutes per night. DeRozan sits outside the Top 200 in per-game fantasy value, and he’s rostered in just 26% of Yahoo! leagues.",
+  "author": "Zak Hanshew",
+  "category": "",
+  "source": "Chris B. Haynes",
+  "link": "https://www.nbcsports.com/nba/demar-derozan/9628/news",
+  "pubDate": "Thu, 24 Dec 2026 20:38:28 +0000"
+ },
+ {
   "id": "05fe3925ba88a96b",
   "player": "Donte DiVincenzo",
   "team": "MIN",
@@ -1773,30 +1797,6 @@
   "category": "Recap",
   "source": "",
   "link": "https://www.nbcsports.com/nba/victor-wembanyama/169512/news",
-  "pubDate": "Mon, 21 Dec 2026 02:44:09 +0000"
- },
- {
-  "id": "bdc8a854d1f54570",
-  "player": "Zion Williamson",
-  "team": "NOP",
-  "headline": "Zion Williamson tallied a team-high 17 points (7-of-16 FGs, 2-of-4 FTs), four rebounds, three assists, one steal, two blocks and one three-pointer over 40 minutes in Sunday’s loss to the Spurs.",
-  "body": "- George Bissell",
-  "author": "",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/zion-williamson/10876/news",
-  "pubDate": "Mon, 21 Dec 2026 02:44:09 +0000"
- },
- {
-  "id": "19e16f32bba2a9bd",
-  "player": "Devin Vassell",
-  "team": "SAS",
-  "headline": "Devin Vassell posted 21 points (8-of-15 FGs, 2-of-2 FTs), six rebounds, five assists, two steals and three three-pointers over 31 minutes in Sunday’s win over the Pelicans.",
-  "body": "- George Bissell",
-  "author": "",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/devin-vassell/11032/news",
   "pubDate": "Mon, 21 Dec 2026 02:44:09 +0000"
  }
 ]
