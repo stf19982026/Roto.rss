@@ -1,5 +1,29 @@
 [
  {
+  "id": "c1922d34f2e6e520",
+  "player": "Josh Hart",
+  "team": "NYK",
+  "headline": "Josh Hart recorded a double-double on Friday with 17 points (6-of-11 FGs, 2-of-4 FTs), 10 rebounds, three assists, one steal and three three-pointers against the Spurs.",
+  "body": "Hart was able to record his fourth double-double of the season and his first of the month, though it wasn’t enough for the Knicks to snap this losing streak. Hart’s numbers and impact are down this season, and there have been rumors swirling about the Knicks making trades at the deadline if they can’t get their season back on track. More performances like this from Hart should help, even if it wasn’t enough in this game.",
+  "author": "Noah Rubin",
+  "category": "Recap",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/josh-hart/10642/news",
+  "pubDate": "Fri, 25 Dec 2026 20:28:19 +0000"
+ },
+ {
+  "id": "318d8f046787d127",
+  "player": "Karl-Anthony Towns",
+  "team": "NYK",
+  "headline": "Karl-Anthony Towns recorded a double-double on Friday with 15 points (7-of-12 FGs), 11 rebounds, two assists, two steals and one three-pointer against the Spurs.",
+  "body": "KAT was still able to play most of this game, but he fouled out late, which forced the Knicks to use a smaller lineup to close things out. Towns was able to keep his double-double streak alive, so getting a four-year, $220 million extension didn’t change that. He has had a strong season, and now that the contract negotiations are out of the way, hopefully the Knicks can start to get their season back on track.",
+  "author": "Noah Rubin",
+  "category": "Recap",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/karl-anthony-towns/10334/news",
+  "pubDate": "Fri, 25 Dec 2026 20:28:19 +0000"
+ },
+ {
   "id": "3862dcbb54e14fae",
   "player": "Jalen Brunson",
   "team": "NYK",
@@ -1773,30 +1797,6 @@
   "category": "Injury",
   "source": "NBA Injury Report",
   "link": "https://www.nbcsports.com/nba/karim-lopez/0000019e-f8cd-df54-a1bf-fcfdfc110000/news",
-  "pubDate": "Mon, 21 Dec 2026 19:33:42 +0000"
- },
- {
-  "id": "a609839dd63a0a82",
-  "player": "Isaiah Stewart",
-  "team": "MEM",
-  "headline": "Isaiah Stewart (knee) is questionable for Monday’s game against the Pelicans.",
-  "body": "Stewart played 22 minutes off the bench in Sunday’s loss to the Suns and would likely take on a similar role if available on Monday. If he can’t play, that would free up additional minutes for Taylor Hendricks.",
-  "author": "Raphielle Johnson",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/isaiah-stewart/11004/news",
-  "pubDate": "Mon, 21 Dec 2026 19:33:42 +0000"
- },
- {
-  "id": "3db802c754b3e990",
-  "player": "Cameron Boozer",
-  "team": "MEM",
-  "headline": "Cameron Boozer (ankle) is questionable for Monday’s game against the Pelicans.",
-  "body": "Boozer, who was doubtful for Sunday’s loss to the Suns being ruled out, is closing in on a return to action. Kris Murray has been the replacement in the starting lineup, and that should remain the case until the rookie forward is cleared to play.",
-  "author": "Raphielle Johnson",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/cameron-boozer/0000019e-f8cd-df54-a1bf-fcfdfe290000/news",
   "pubDate": "Mon, 21 Dec 2026 19:33:42 +0000"
  }
 ]
