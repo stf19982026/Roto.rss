@@ -1,5 +1,41 @@
 [
  {
+  "id": "1fd96114344c6cce",
+  "player": "Jusuf Nurkić",
+  "team": "UTA",
+  "headline": "Jusuf Nurkić (foot) is questionable for Saturday’s game against the Pacers.",
+  "body": "The Jazz play on Saturday and Sunday, which could mean Nurkić and Jaren Jackson Jr. miss one game each. Jackson is not on the injury report for Saturday’s game. If Nurkić can’t play against the Pacers, that would free up more minutes for Jaxson Hayes.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/jusuf-nurkic/10205/news",
+  "pubDate": "Sat, 26 Dec 2026 00:29:44 +0000"
+ },
+ {
+  "id": "faf99df76343bafe",
+  "player": "Lauri Markkanen",
+  "team": "UTA",
+  "headline": "Lauri Markkanen (calf) is questionable for Saturday’s game against the Pacers.",
+  "body": "Markkanen, who hasn’t missed a game since returning from a fractured right hand, is dealing with a left calf contusion. If he can’t play on Saturday, the Jazz may bring Jusuf Nurkić back into the starting lineup. However, Nurkić is also questionable, which could lead to Jaxson Hayes starting if both can’t play.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/lauri-markkanen/10584/news",
+  "pubDate": "Sat, 26 Dec 2026 00:29:44 +0000"
+ },
+ {
+  "id": "4650813f3da15468",
+  "player": "Josh Green",
+  "team": "UTA",
+  "headline": "Josh Green (ankle) is out for Saturday’s game against the Pacers.",
+  "body": "Green hasn’t appeared in a game since spraining his right ankle during a December 1 game against the Warriors. Brice Sensabaugh was the most recent fifth starter for Wednesday’s win over the Knicks and could retain that role on Saturday. However, he hasn’t been consistent enough to merit a roster spot in most redraft leagues.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/josh-green/10999/news",
+  "pubDate": "Sat, 26 Dec 2026 00:29:44 +0000"
+ },
+ {
   "id": "672f49afa82f4705",
   "player": "P.J. Washington",
   "team": "DAL",
@@ -1762,41 +1798,5 @@
   "source": "NBA Injury Report",
   "link": "https://www.nbcsports.com/nba/michael-porter-jr/10820/news",
   "pubDate": "Tue, 22 Dec 2026 01:52:00 +0000"
- },
- {
-  "id": "b81842f652d4cec8",
-  "player": "Jrue Holiday",
-  "team": "POR",
-  "headline": "Jrue Holiday (shoulder) is available for Monday’s game against the Nets.",
-  "body": "Holiday is dealing with soreness in his left shoulder, but was ultimately cleared for Monday’s game against the Nets. The 36-year-old missed five games earlier this month because of issues with the same shoulder.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/jrue-holiday/9629/news",
-  "pubDate": "Mon, 21 Dec 2026 22:46:20 +0000"
- },
- {
-  "id": "02efc5ab45c6aff9",
-  "player": "Andrew Wiggins",
-  "team": "MIA",
-  "headline": "Andrew Wiggins (back) is available for Monday’s game against the Bulls.",
-  "body": "Wiggins is good to go after missing Miami’s last two games, the second of which was due to back spasms. His return could push Tim Hardaway Jr. back out of the rotation entirely, but this won’t significantly affect fantasy basketball.",
-  "author": "Raphielle Johnson",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/andrew-wiggins/10207/news",
-  "pubDate": "Mon, 21 Dec 2026 22:46:20 +0000"
- },
- {
-  "id": "057eecc61b3105f2",
-  "player": "Will Riley",
-  "team": "WAS",
-  "headline": "Will Riley (toe) is questionable for Tuesday’s game against the Raptors.",
-  "body": "Riley, who played 22 minutes off the bench in Sunday’s loss to the Wizards, is dealing with a sore right toe. With Tre Johnson (knee) also questionable for Tuesday’s game, Bub Carrington and Tre Mann could play more minutes if both sit.",
-  "author": "Raphielle Johnson",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/will-riley/248880/news",
-  "pubDate": "Mon, 21 Dec 2026 22:46:20 +0000"
  }
 ]
