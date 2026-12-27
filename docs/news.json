@@ -1,5 +1,41 @@
 [
  {
+  "id": "9a7e494007cb81a5",
+  "player": "Caris LeVert",
+  "team": "MIL",
+  "headline": "Caris LeVert (knee) is available for Sunday’s game against the Magic.",
+  "body": "No surprise here as LeVert was initially listed as probable. The 32-year-old guard missed the last four games due to left patellar tendinopathy. He’s still not a priority in most fantasy leagues.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/caris-levert/00000188-9cf0-da6b-abd8-fcfdc91d0127/news",
+  "pubDate": "Sun, 27 Dec 2026 17:20:05 +0000"
+ },
+ {
+  "id": "dafe612367a7235d",
+  "player": "Kevin Porter",
+  "team": "ORL",
+  "headline": "Kevin Porter Jr. (hip) is questionable for Sunday’s game against the Bucks.",
+  "body": "Porter left Saturday’s game against the Raptors in the first half with a sore right hip. His status for Sunday remains up in the air due to the same injury. Jevon Carter, Alex Morales and Jamal Cain could enter the rotation if Porter is ruled out.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/kevin-porter-jr/10862/news",
+  "pubDate": "Sun, 27 Dec 2026 17:20:05 +0000"
+ },
+ {
+  "id": "10f98c0b2e0ce58e",
+  "player": "Kel'el Ware",
+  "team": "MIL",
+  "headline": "Kel’el Ware (hamstring) is available for Sunday’s game against the Magic.",
+  "body": "Ware is dealing with left hamstring soreness, but has been cleared to play against the Magic Sunday. The 22-year-old center is coming off a big game with 19 points and 19 rebounds in Wednesday’s loss to the Timberwolves.",
+  "author": "Nick Shlain",
+  "category": "Injury",
+  "source": "",
+  "link": "https://www.nbcsports.com/nba/kelel-ware/206367/news",
+  "pubDate": "Sun, 27 Dec 2026 17:20:05 +0000"
+ },
+ {
   "id": "ac9ec3108597174d",
   "player": "Baba Miller",
   "team": "LAC",
@@ -1762,41 +1798,5 @@
   "source": "NBA Lineups",
   "link": "https://www.nbcsports.com/nba/kyle-kuzma/00000188-9cf0-da6b-abd8-fcfdc91e0003/news",
   "pubDate": "Thu, 24 Dec 2026 01:18:41 +0000"
- },
- {
-  "id": "87d7302674afa139",
-  "player": "Daeqwon Plowden",
-  "team": "SAC",
-  "headline": "Daeqwon Plowden (shoulder) is available for Wednesday’s game against the Mavericks.",
-  "body": "Plowden is good to go after initially being listed as questionable. He’s been in a limited role most nights, so fantasy managers don’t need to consider adding him.",
-  "author": "Raphielle Johnson",
-  "category": "",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/daeqwon-plowden/00000188-9cf2-da6b-abd8-fcff24fd0249/news",
-  "pubDate": "Thu, 24 Dec 2026 01:18:41 +0000"
- },
- {
-  "id": "65024802e3741081",
-  "player": "Leaky Black",
-  "team": "SAC",
-  "headline": "Leaky Black (ankle) is out for Wednesday’s matchup with the Mavericks.",
-  "body": "Unsurprisingly, Black will sit out on Wednesday, and his minutes should be absorbed by Malik Monk and Daeqwon Plowden (shoulder), who is listed as available.",
-  "author": "Zak Hanshew",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/leaky-black/170996/news",
-  "pubDate": "Wed, 23 Dec 2026 21:29:41 +0000"
- },
- {
-  "id": "663ab5d979914776",
-  "player": "Domantas Sabonis",
-  "team": "SAC",
-  "headline": "Domantas Sabonis (thigh) is available for Wednesday’s game against the Mavericks.",
-  "body": "Sabonis was initially listed as questionable with a thigh injury, but has since been cleared for action against the Mavericks Wednesday. He’ll start with Maxime Raynaud handling the backup center minutes.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/domantas-sabonis/10476/news",
-  "pubDate": "Wed, 23 Dec 2026 21:29:41 +0000"
  }
 ]
