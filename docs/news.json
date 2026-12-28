@@ -1,5 +1,17 @@
 [
  {
+  "id": "885b204b6d0c42ab",
+  "player": "Caleb Wilson",
+  "team": "CHI",
+  "headline": "According to Bulls insider K.C. Johnson, Caleb Wilson (hand) will play both legs of Chicago’s back-to-back set, but his minutes will be limited.",
+  "body": "Wilson returned from a 20-game absence in Saturday’s loss to the Pistons and logged 22 minutes. The Bulls play a Tuesday-Wednesday back-to-back set against the Hawks and Celtics, respectively, and they finish out Week 10 against the Lakers on Saturday.",
+  "author": "Zak Hanshew",
+  "category": "Injury",
+  "source": "K.C. Johnson",
+  "link": "https://www.nbcsports.com/nba/caleb-wilson/0000019e-f8ce-df54-a1bf-fcfe1aa60000/news",
+  "pubDate": "Mon, 28 Dec 2026 19:23:45 +0000"
+ },
+ {
   "id": "434647cb0fb405f7",
   "player": "Al Horford",
   "team": "GSW",
@@ -1785,18 +1797,6 @@
   "category": "Injury",
   "source": "NBA Injury Report",
   "link": "https://www.nbcsports.com/nba/lauri-markkanen/10584/news",
-  "pubDate": "Sat, 26 Dec 2026 00:29:44 +0000"
- },
- {
-  "id": "4650813f3da15468",
-  "player": "Josh Green",
-  "team": "UTA",
-  "headline": "Josh Green (ankle) is out for Saturday’s game against the Pacers.",
-  "body": "Green hasn’t appeared in a game since spraining his right ankle during a December 1 game against the Warriors. Brice Sensabaugh was the most recent fifth starter for Wednesday’s win over the Knicks and could retain that role on Saturday. However, he hasn’t been consistent enough to merit a roster spot in most redraft leagues.",
-  "author": "Raphielle Johnson",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/josh-green/10999/news",
   "pubDate": "Sat, 26 Dec 2026 00:29:44 +0000"
  }
 ]
