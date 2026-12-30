@@ -1,5 +1,65 @@
 [
  {
+  "id": "58f4484752938c20",
+  "player": "Cameron Carr",
+  "team": "LAL",
+  "headline": "Cameron Carr (hip) is probable for Thursday’s game against the Pelicans.",
+  "body": "Carr suffered a hip contusion during the Lakers’ Christmas Day loss to the 76ers and has not played since. While he’s on track to return Thursday, the rookie likely won’t get the minutes needed to impact fantasy basketball.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/cameron-carr/0000019e-f8cd-df54-a1bf-fcfde7ad0000/news",
+  "pubDate": "Wed, 30 Dec 2026 23:08:30 +0000"
+ },
+ {
+  "id": "3435f6df988e6999",
+  "player": "Nate Bittle",
+  "team": "TOR",
+  "headline": "Nate Bittle (shin) is available for Wednesday’s game against the Wizards.",
+  "body": "Bittle will play despite dealing with shin inflammation. However, with Collin Murray-Boyles and Jakob Poeltl available, the rookie’s opportunities are likely to be limited.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "Zulfi Sheikh",
+  "link": "https://www.nbcsports.com/nba/nate-bittle/0000019e-c7e6-d627-adbe-eff6d40d0000/news",
+  "pubDate": "Wed, 30 Dec 2026 23:08:30 +0000"
+ },
+ {
+  "id": "9ad54cdb7d4ccd30",
+  "player": "Immanuel Quickley",
+  "team": "TOR",
+  "headline": "Immanuel Quickley (finger) is out for Wednesday’s game against the Wizards.",
+  "body": "Due to a sprained right middle finger, Quickley will not play on Wednesday and is considered day-to-day, according to Raptors head coach Darko Rajakovic. Jamal Shead could move into the starting lineup, and he’s worth streaming if he does.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "Zulfi Sheikh",
+  "link": "https://www.nbcsports.com/nba/immanuel-quickley/11022/news",
+  "pubDate": "Wed, 30 Dec 2026 23:08:30 +0000"
+ },
+ {
+  "id": "193c9905b1d53d9d",
+  "player": "Trevon Brazile",
+  "team": "DEN",
+  "headline": "Trevon Brazile (thumb) is out for Thursday’s game against the Timberwolves.",
+  "body": "Brazile will miss another game as he recovers from a sprained right thumb. With Rui Hachimura (illness) and Derrick Jones Jr. (adductor) also out, the Nuggets will need to rely more on Julian Strawther, who could start.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/trevon-brazile/0000019e-fdf4-df54-a1bf-fdf478720000/news",
+  "pubDate": "Wed, 30 Dec 2026 23:08:30 +0000"
+ },
+ {
+  "id": "00013e5e6944faaf",
+  "player": "Bones Hyland",
+  "team": "MIN",
+  "headline": "Bones Hyland (ankle) is out for Thursday’s game against the Nuggets.",
+  "body": "Hyland remains out for a fourth straight game due to a sprained right ankle. Donte DiVincenzo’s return from an Achilles tendon rupture has helped the Timberwolves on the perimeter, but he remains under a minutes limit. Cody Williams and Isaiah Evans have played recent rotation minutes, but neither player is worth adding in redraft leagues.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/bones-hyland/11134/news",
+  "pubDate": "Wed, 30 Dec 2026 23:08:30 +0000"
+ },
+ {
   "id": "9a5cafc9415009ca",
   "player": "Joan Beringer",
   "team": "MIN",
@@ -1738,65 +1798,5 @@
   "source": "",
   "link": "https://www.nbcsports.com/nba/kris-murray/169528/news",
   "pubDate": "Sun, 27 Dec 2026 21:29:18 +0000"
- },
- {
-  "id": "2b07a0a5eefda07b",
-  "player": "Brandon Ingram",
-  "team": "LAC",
-  "headline": "Brandon Ingram (heel) has been ruled out against the 76ers on Sunday.",
-  "body": "Ingram will be sidelined for the second leg of this back-to-back after scoring 19 points in Saturday’s loss to Memphis. Max Strus or Kobe Sanders should replace him in the starting lineup.",
-  "author": "Noah Rubin",
-  "category": "Injury",
-  "source": "Clippers PR",
-  "link": "https://www.nbcsports.com/nba/brandon-ingram/10467/news",
-  "pubDate": "Sun, 27 Dec 2026 21:29:18 +0000"
- },
- {
-  "id": "64bf61cf75277a31",
-  "player": "Landry Shamet",
-  "team": "NYK",
-  "headline": "Landry Shamet (calf) is available to play against the Nets on Sunday.",
-  "body": "Shamet will be back following a five-game absence. He has played a large reserve role when available this season and should get back to that in this game. Jordan Clarkson will likely lose out on minutes with Shamet back.",
-  "author": "Noah Rubin",
-  "category": "Injury",
-  "source": "NBA Injury Report",
-  "link": "https://www.nbcsports.com/nba/landry-shamet/10748/news",
-  "pubDate": "Sun, 27 Dec 2026 21:29:18 +0000"
- },
- {
-  "id": "794977753a9c404a",
-  "player": "LeBron James",
-  "team": "PHI",
-  "headline": "LeBron James (back) is out for Sunday’s game against the Clippers.",
-  "body": "LeBron is dealing with low-back/sciatica injury management. With Joel Embiid still doubtful, Adem Bona could move into the starting lineup and be worth streaming consideration against the Clippers Sunday.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/lebron-james/9844/news",
-  "pubDate": "Sun, 27 Dec 2026 21:29:18 +0000"
- },
- {
-  "id": "16983589415d161b",
-  "player": "Corey Kispert",
-  "team": "ATL",
-  "headline": "Corey Kispert (personal) is out for Sunday’s game against the Spurs.",
-  "body": "Kispert is set to miss Sunday’s game due to personal reasons. With the Hawks dealing with injuries to Jalen Johnson and Aaron Wiggins (Achilles), Lu Dort’s role should be even more secure with Kispert sidelined.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/corey-kispert/11163/news",
-  "pubDate": "Sun, 27 Dec 2026 19:52:49 +0000"
- },
- {
-  "id": "eb15e316f29130b1",
-  "player": "Jabari Smith",
-  "team": "HOU",
-  "headline": "Jabari Smith Jr. (ankle) is available for Sunday’s game against the Thunder.",
-  "body": "Smith is dealing with a sprained right ankle. The 23-year-old forward practiced Saturday and will play Sunday against the Thunder. Rockets coach Ime Udoka said Smith won’t have a minutes restriction. Marcus Smart will return to the bench with Smith back in the starting lineup.",
-  "author": "Nick Shlain",
-  "category": "Injury",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/jabari-smith-jr/11253/news",
-  "pubDate": "Sun, 27 Dec 2026 19:52:49 +0000"
  }
 ]
