@@ -1,5 +1,41 @@
 [
  {
+  "id": "8f782c786709d2b3",
+  "player": "Caleb Martin",
+  "team": "DAL",
+  "headline": "Caleb Martin (ankle) is doubtful for Friday’s game against the Rockets.",
+  "body": "Martin, who’s started 21 of the 24 games he’s played this season, is dealing with a left ankle contusion. His likely absence on Friday would most benefit Naji Marshall, with Max Christie as another potential replacement in the starting lineup.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/caleb-martin/10948/news",
+  "pubDate": "Thu, 31 Dec 2026 23:58:10 +0000"
+ },
+ {
+  "id": "466d8a132b400741",
+  "player": "Tobi Lawal",
+  "team": "DAL",
+  "headline": "Tobi Lawal (ankle) is out for Friday’s game against the Rockets.",
+  "body": "Lawal isn’t in the Mavericks’ rotation when healthy, so his continued absence won’t affect fantasy basketball.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/tobi-lawal/0000019e-fdf4-df54-a1bf-fdf45c450000/news",
+  "pubDate": "Thu, 31 Dec 2026 23:58:10 +0000"
+ },
+ {
+  "id": "a881581dec9dbf3b",
+  "player": "Daniel Gafford",
+  "team": "DAL",
+  "headline": "Daniel Gafford (knee) is doubtful for Friday’s game against the Rockets.",
+  "body": "Gafford, who played 32 minutes in Tuesday’s win over the Heat, is dealing with a sprained left knee. The doubtful tag suggests he’s unlikely to play on Friday, which would likely move Santi Aldama into the starting lineup.",
+  "author": "Raphielle Johnson",
+  "category": "Injury",
+  "source": "NBA Injury Report",
+  "link": "https://www.nbcsports.com/nba/daniel-gafford/10887/news",
+  "pubDate": "Thu, 31 Dec 2026 23:58:10 +0000"
+ },
+ {
   "id": "ca4ebb38cd11332c",
   "player": "LeBron James",
   "team": "PHI",
@@ -1761,42 +1797,6 @@
   "category": "Recap",
   "source": "",
   "link": "https://www.nbcsports.com/nba/cedric-coward/206400/news",
-  "pubDate": "Mon, 28 Dec 2026 08:35:39 +0000"
- },
- {
-  "id": "4683d68552806178",
-  "player": "Cameron Boozer",
-  "team": "MEM",
-  "headline": "Cameron Boozer accounted for 14 points (4-of-10 FGs, 5-of-7 FTs), two rebounds, three assists and one three-pointer in Sunday’s loss to the Lakers.",
-  "body": "Kris Murray’s absence for Sunday’s game opened the door for Boozer to start after coming off the bench in his first three games back from a sprained ankle. The rookie forward didn’t have a particularly impactful night against the Lakers, but he played 27 minutes after logging no more than 21 minutes in any of his prior three appearances. The Grizzlies only play two games in Week 10, which isn’t great news for those counting on Boozer’s production. However, that may be a good opportunity for the team to ramp up his minutes ahead of a busier Week 11 slate.",
-  "author": "Raphielle Johnson",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/cameron-boozer/0000019e-f8cd-df54-a1bf-fcfdfe290000/news",
-  "pubDate": "Mon, 28 Dec 2026 08:35:39 +0000"
- },
- {
-  "id": "5eb41f8d20d86927",
-  "player": "Cam Spencer",
-  "team": "MEM",
-  "headline": "Cam Spencer finished Sunday’s loss to the Lakers with 15 points (6-of-12 FGs, 2-of-2 FTs), three rebounds, four assists and one three-pointer.",
-  "body": "With Ty Jerome sidelined by a hamstring injury, Spencer has started the Grizzlies’ last 10 games. During this stretch, he’s averaged 17.8 points, 3.7 rebounds, 7.4 assists, 2.1 steals and 2.6 three-pointers per game, shooting 45.7 percent from the field and 94.4 percent from the foul line. That’s an excellent return for a player who entered the season with an ADP outside the first 100 picks. Jerome’s eventual return may lead some to consider selling high on Spencer, but there’s a case for holding onto him.",
-  "author": "Raphielle Johnson",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/cam-spencer/200965/news",
-  "pubDate": "Mon, 28 Dec 2026 08:35:39 +0000"
- },
- {
-  "id": "d52814e429bf58eb",
-  "player": "Anfernee Simons",
-  "team": "PHI",
-  "headline": "Anfernee Simons provided a boost off the bench with 17 points (6-of-13 FGs), four rebounds, one assist and five three-pointers against the Clippers on Sunday.",
-  "body": "Simons is certainly capable of getting hot, as he did in this game, but he hasn’t made much of an impact recently. This was his highest scoring game in a month and just his third time scoring in double figures in December. Simons hasn’t produced consistently enough for him to be worth rostering in most formats, even if he played well in this game. He’ll continue to be an important role player for the 76ers, though he should be left on the waiver wire, barring an injury to a starter in the backcourt.",
-  "author": "Noah Rubin",
-  "category": "Recap",
-  "source": "",
-  "link": "https://www.nbcsports.com/nba/anfernee-simons/10715/news",
   "pubDate": "Mon, 28 Dec 2026 08:35:39 +0000"
  }
 ]
